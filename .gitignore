@@ -14,6 +14,10 @@ __pycache__/
 .idea/
 
 # Sensitive data
+docs/referencias/*.xlsx
+*.xlsx
+*.xls
+*.csv
 data/
 outputs/
 dataset.csv
